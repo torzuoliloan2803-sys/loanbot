@@ -1,0 +1,12 @@
+{
+  "name": "loanbot",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.18.0",
+    "openai": "^4.103.0"
+  }
+}
